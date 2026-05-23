@@ -22,6 +22,8 @@
   <a href="https://linkedin.com/in/shivanshg2344">LinkedIn</a>
   ·
   <a href="https://github.com/shivansh2344">GitHub</a>
+  ·
+  <a href="https://portfolio-nu-ochre-btj53u2xks.vercel.app/">Portfolio</a>
 </p>
 
 <p align="center">
